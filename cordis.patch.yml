@@ -1,0 +1,7 @@
+- insert:
+    - id: laobos-git
+      name: '@laobos/dsh-git'
+      config:
+        databasePath: !!js dshHomePath('data/laobos-git.db')
+        planPreset: read-only
+        fallbackPreset: workspace-write
